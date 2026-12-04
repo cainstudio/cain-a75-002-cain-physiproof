@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 49408,
+      "sha256": "6276d1c4948ecab9855605d0f7d3d8b22f6e34b201d88937afa47c07814de00f"
+    },
+    "report.md": {
+      "bytes": 2457,
+      "sha256": "9f948ddb6417fd6c138a381a7f9a15a3d663f96ccb5be76fb12f828ecc85a54b"
+    }
+  },
+  "created_at": "2026-12-04T11:08:40Z",
+  "engine": "lab_preflight",
+  "engine_module": "cain_a75_engines/labpreflight/engine.py",
+  "name": "Physical Autonomy Assurance Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-002",
+  "status": "DELIVERABLE"
+}
